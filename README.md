@@ -1,16 +1,48 @@
 ## Hi there 👋
 
-<!--
-**lulamarcos88-cmyk/lulamarcos88-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👨‍💻 About Me (versão sincera)
 
-Here are some ideas to get you started:
+I'm ronz ou Riquelme Oliveira direto de Cajazeiras, Brazil 🇧🇷
+mas no GitHub sou conhecido como:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ☠️ O Programador do Caos
+
+* 🔭 Atualmente trabalhando como trainee em uma Junior Enterprise
+  (basicamente sendo explorado com educação)
+
+* 📚 Atualmente aprendendo várias linguagens de programação
+  (e esquecendo todas no dia seguinte)
+
+* ⚡ No tempo livre eu programo
+  e no resto do tempo eu tento descobrir por que não compilou
+
+---
+
+## 🛠 Languages and Tools
+
+☕ Café
+🐍 Stack Overflow
+🔥 `Ctrl + C` + `Ctrl + V`
+💀 commits suspeitos às 3AM
+🧠 gambiarra premium
+🚨 `git push --force` sem medo
+📉 autoestima após erro em produção
+
+Especialista em:
+
+* transformar bug em feature
+* falar “na minha máquina funciona”
+* criar arquivo `final_final_agora_vai.js`
+* abrir 47 abas e não resolver nada
+
+---
+
+## 🔥 My Stats
+
+📈 streak graph = noites sem dormir
+📊 stats graph = sofrimento em tempo real
+🧾 languages graph = porcentagem de desespero por linguagem
+
+---
+
+> “Não sou ruim programando, só estou em beta eterno.”
